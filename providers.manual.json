@@ -1,0 +1,5 @@
+{
+  "structure": {"service": "manual"},
+  "logic": {"service": "manual"},
+  "safety": {"service": "manual"}
+}

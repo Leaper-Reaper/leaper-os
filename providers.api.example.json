@@ -1,0 +1,5 @@
+{
+  "structure": {"service": "gemini", "model": "ここにモデル名"},
+  "logic": {"service": "grok", "model": "ここにモデル名"},
+  "safety": {"service": "claude", "model": "ここにモデル名"}
+}
